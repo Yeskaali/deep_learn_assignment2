@@ -1,0 +1,11 @@
+url,intent,technique,score,alert
+https://www.paypal-account-verify.com,evasion,"shortcut: canonical https://www. form, no path",0.0077,0
+https://www.paypa1.com,evasion,look-alike characters (1 for l),0.0008,0
+https://www.rnicrosoft.com,evasion,look-alike characters (rn for m),0.0017,0
+https://www.paypal.com.secure-verify.net,evasion,brand name in subdomain,0.0038,0
+https://www.amazon.account-security-check.com,evasion,brand name in subdomain,0.037,0
+https://www.city-museum.org/,false alarm,shortcut: only a trailing slash added,0.9994,1
+https://www.example-university.edu/admissions,false alarm,short path after the domain,0.9997,1
+http://library.example-university.edu/opening-hours,false alarm,shortcut: no https and no www,1.0,1
+https://docs.example-project.org/en/latest/install.html,false alarm,"long path, subdomain instead of www",1.0,1
+https://shop.local-bakery.kz/menu/cakes?category=birthday&page=2,false alarm,long path with query string,1.0,1
