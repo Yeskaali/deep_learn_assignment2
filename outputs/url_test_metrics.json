@@ -1,0 +1,38 @@
+{
+  "PR-AUC":{
+    "TF-IDF + LR":0.9994593457,
+    "Char-CNN":0.9992950769
+  },
+  "F1":{
+    "TF-IDF + LR":0.9978722686,
+    "Char-CNN":0.9981765381
+  },
+  "Precision":{
+    "TF-IDF + LR":0.9992559524,
+    "Char-CNN":0.9993914396
+  },
+  "Recall":{
+    "TF-IDF + LR":0.9964924115,
+    "Char-CNN":0.9969645868
+  },
+  "FPR":{
+    "TF-IDF + LR":0.000546231,
+    "Char-CNN":0.0004469163
+  },
+  "TP":{
+    "TF-IDF + LR":14773.0,
+    "Char-CNN":14780.0
+  },
+  "FP":{
+    "TF-IDF + LR":11.0,
+    "Char-CNN":9.0
+  },
+  "FN":{
+    "TF-IDF + LR":52.0,
+    "Char-CNN":45.0
+  },
+  "TN":{
+    "TF-IDF + LR":20127.0,
+    "Char-CNN":20129.0
+  }
+}
