@@ -1,0 +1,56 @@
+{
+  "n":{
+    "('Count + LR', 'all')":22500.0,
+    "('Count + LR', 'unseen')":858.0,
+    "('LSTM', 'all')":22500.0,
+    "('LSTM', 'unseen')":858.0
+  },
+  "anomalies":{
+    "('Count + LR', 'all')":659.0,
+    "('Count + LR', 'unseen')":167.0,
+    "('LSTM', 'all')":659.0,
+    "('LSTM', 'unseen')":167.0
+  },
+  "PR-AUC":{
+    "('Count + LR', 'all')":0.9508499871,
+    "('Count + LR', 'unseen')":0.8901174918,
+    "('LSTM', 'all')":0.9903466701,
+    "('LSTM', 'unseen')":0.9690506725
+  },
+  "F1":{
+    "('Count + LR', 'all')":0.9791356185,
+    "('Count + LR', 'unseen')":0.9401709402,
+    "('LSTM', 'all')":0.9808722265,
+    "('LSTM', 'unseen')":0.9418960245
+  },
+  "FPR":{
+    "('Count + LR', 'all')":0.0011904217,
+    "('Count + LR', 'unseen')":0.0274963821,
+    "('LSTM', 'all')":0.0003204981,
+    "('LSTM', 'unseen')":0.008683068
+  },
+  "TP":{
+    "('Count + LR', 'all')":657.0,
+    "('Count + LR', 'unseen')":165.0,
+    "('LSTM', 'all')":641.0,
+    "('LSTM', 'unseen')":154.0
+  },
+  "FP":{
+    "('Count + LR', 'all')":26.0,
+    "('Count + LR', 'unseen')":19.0,
+    "('LSTM', 'all')":7.0,
+    "('LSTM', 'unseen')":6.0
+  },
+  "FN":{
+    "('Count + LR', 'all')":2.0,
+    "('Count + LR', 'unseen')":2.0,
+    "('LSTM', 'all')":18.0,
+    "('LSTM', 'unseen')":13.0
+  },
+  "TN":{
+    "('Count + LR', 'all')":21815.0,
+    "('Count + LR', 'unseen')":672.0,
+    "('LSTM', 'all')":21834.0,
+    "('LSTM', 'unseen')":685.0
+  }
+}
